@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Cam Study</string>
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="no_objects_detected">No objects detected</string>
+    <string name="detection_failed">Object detection failed</string>
+    <string name="translation_failed">Translation failed</string>
+    <string name="tts_failed">Text-to-speech initialization failed</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="select_from_gallery">Gallery</string>
+    <string name="translate">Translate</string>
+    <string name="speak">Speak</string>
+    <string name="detected_object">Detected: %1$s (%.2f%%)</string>
+</resources>

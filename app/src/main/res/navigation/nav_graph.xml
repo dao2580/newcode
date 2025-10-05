@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/cameraFragment">
+
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="vn.edu.usth.cam_study.ui.CameraFragment"
+        android:label="Camera Detection"
+        tools:layout="@layout/fragment_camera">
+        <action
+            android:id="@+id/action_camera_to_translation"
+            app:destination="@id/translationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/translationFragment"
+        android:name="vn.edu.usth.cam_study.ui.TranslationFragment"
+        android:label="Translation"
+        tools:layout="@layout/fragment_translation">
+        <argument
+            android:name="detectionResult"
+            app:argType="vn.edu.usth.cam_study.model.DetectionResult" />
+    </fragment>
+
+</navigation>
